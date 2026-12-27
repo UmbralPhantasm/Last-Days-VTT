@@ -1,0 +1,74 @@
+{
+  "name": "Anxious",
+  "type": "criticalInjury",
+  "img": "icons/svg/terror.svg",
+  "system": {
+    "category": "mental",
+    "active": true,
+    "lethal": false,
+    "deathSaveModifier": 0,
+    "timeLimit": "",
+    "healingTime": "D6",
+    "permanent": false,
+    "instantDeath": false,
+    "stabilized": false,
+    "deathSaveSkill": "",
+    "rollRange": "22–24",
+    "blocksActions": false,
+    "description": "Modifier −1 on all Wits-based rolls; healing time D6 days.",
+    "price": 0,
+    "effects": [
+      {
+        "id": "automaticRollModifier-wits",
+        "active": true,
+        "type": "automaticRollModifier",
+        "application": "passive",
+        "target": "wits",
+        "attribute": "",
+        "label": "",
+        "description": "",
+        "targetMode": "",
+        "scaling": "",
+        "category": "physical",
+        "resource": "",
+        "mode": "",
+        "duration": "",
+        "handler": "",
+        "filter": "",
+        "status": "",
+        "affectedAttributes": "",
+        "affectedSkills": "",
+        "armorApplies": false,
+        "multiplier": 0,
+        "value": -1
+      }
+    ],
+    "recovery": {
+      "initialized": false,
+      "totalDays": 0,
+      "remainingDays": 0,
+      "lastProcessedAt": 0,
+      "careCredits": 0,
+      "lastCareDay": -1,
+      "deathSaveDue": false,
+      "nextDeathSaveAt": 0,
+      "nextDeathSaveRound": 0,
+      "treatmentLocked": false
+    },
+    "location": ""
+  },
+  "flags": {
+    "fvtt-yze-srd": {
+      "criticalInjuryKey": "mental-22-24-anxious",
+      "srdKey": "item:criticalInjury:anxious"
+    }
+  },
+  "folder": "UsvsCyRyoo9EILz6",
+  "ownership": {
+    "default": 2
+  },
+  "_id": "TOw4Ou1zrZv0xqdm",
+  "effects": [],
+  "sort": 0,
+  "_key": "!items!TOw4Ou1zrZv0xqdm"
+}

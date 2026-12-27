@@ -1,0 +1,74 @@
+{
+  "name": "Severed Arm Artery",
+  "type": "criticalInjury",
+  "img": "icons/svg/blood.svg",
+  "system": {
+    "category": "physical",
+    "active": true,
+    "lethal": true,
+    "deathSaveModifier": -1,
+    "timeLimit": "Stretch",
+    "healingTime": "D6",
+    "permanent": false,
+    "instantDeath": false,
+    "stabilized": false,
+    "deathSaveSkill": "Stamina",
+    "rollRange": "52",
+    "blocksActions": false,
+    "description": "Lethal with −1 to death saves, time limit one stretch. The arm cannot be used; healing time D6 days.",
+    "price": 0,
+    "effects": [
+      {
+        "id": "injuryHands-effect",
+        "active": true,
+        "type": "injuryHands",
+        "application": "passive",
+        "target": "",
+        "attribute": "",
+        "label": "",
+        "description": "",
+        "targetMode": "",
+        "scaling": "",
+        "category": "physical",
+        "resource": "",
+        "mode": "",
+        "duration": "",
+        "handler": "",
+        "filter": "",
+        "status": "",
+        "affectedAttributes": "",
+        "affectedSkills": "",
+        "armorApplies": false,
+        "multiplier": 0,
+        "value": 1
+      }
+    ],
+    "recovery": {
+      "initialized": false,
+      "totalDays": 0,
+      "remainingDays": 0,
+      "lastProcessedAt": 0,
+      "careCredits": 0,
+      "lastCareDay": -1,
+      "deathSaveDue": false,
+      "nextDeathSaveAt": 0,
+      "nextDeathSaveRound": 0,
+      "treatmentLocked": false
+    },
+    "location": "arms"
+  },
+  "flags": {
+    "fvtt-yze-srd": {
+      "criticalInjuryKey": "physical-52-52-severed-arm-artery",
+      "srdKey": "item:criticalInjury:severed-arm-artery"
+    }
+  },
+  "folder": "5leINEuWBtfQWIwD",
+  "ownership": {
+    "default": 2
+  },
+  "_id": "VU2ovLxqtgJqnulU",
+  "effects": [],
+  "sort": 0,
+  "_key": "!items!VU2ovLxqtgJqnulU"
+}

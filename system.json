@@ -1,0 +1,146 @@
+{
+  "id": "fvtt-yze-srd",
+  "title": "YZE System Toolkit (Custom)",
+  "description": "A configurable Year Zero Engine toolkit for creating original games. This game is not affiliated with, sponsored, or endorsed by Fria Ligan AB. The Year Zero Engine System Reference Document is used under Fria Ligan AB's Free Tabletop License.",
+  "authors": [
+    {
+      "name": "MrBaker",
+      "url": "https://github.com/mrbakerslop"
+    }
+  ],
+  "version": "14.0.85",
+  "url": "https://github.com/mrbakerslop/fvtt-yze-srd-toolkit",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "esmodules": [
+    "yze-srd.mjs"
+  ],
+  "styles": [
+    "styles/yze-srd.css"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ],
+  "packs": [
+    {
+      "name": "srd-actors",
+      "label": "YZE SRD Actors",
+      "path": "packs/srd-actors",
+      "type": "Actor",
+      "system": "fvtt-yze-srd"
+    },
+    {
+      "name": "srd-items",
+      "label": "YZE SRD Items",
+      "path": "packs/srd-items",
+      "type": "Item",
+      "system": "fvtt-yze-srd"
+    },
+    {
+      "name": "srd-roll-tables",
+      "label": "YZE SRD Roll Tables",
+      "path": "packs/srd-roll-tables",
+      "type": "RollTable",
+      "system": "fvtt-yze-srd"
+    },
+    {
+      "name": "srd-cards",
+      "label": "YZE SRD Cards",
+      "path": "packs/srd-cards",
+      "type": "Cards",
+      "system": "fvtt-yze-srd"
+    },
+    {
+      "name": "world-setup-guide",
+      "label": "YZE Game World Setup Guide",
+      "path": "packs/world-setup-guide",
+      "type": "JournalEntry",
+      "system": "fvtt-yze-srd"
+    }
+  ],
+  "documentTypes": {
+    "Actor": {
+      "character": {
+        "htmlFields": [
+          "biography"
+        ]
+      },
+      "npc": {
+        "htmlFields": [
+          "biography"
+        ]
+      },
+      "vehicle": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "mount": {
+        "htmlFields": [
+          "description"
+        ]
+      }
+    },
+    "Item": {
+      "archetype": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "skill": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "specialty": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "gear": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "weapon": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "armor": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "consumable": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "spell": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "criticalInjury": {
+        "htmlFields": [
+          "description"
+        ]
+      },
+      "vehicleComponent": {
+        "htmlFields": [
+          "description"
+        ]
+      }
+    }
+  },
+  "primaryTokenAttribute": "resources.health",
+  "secondaryTokenAttribute": "resources.resolve",
+  "socket": true
+}

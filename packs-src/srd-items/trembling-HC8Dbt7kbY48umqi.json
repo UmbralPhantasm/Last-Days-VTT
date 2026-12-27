@@ -1,0 +1,74 @@
+{
+  "name": "Trembling",
+  "type": "criticalInjury",
+  "img": "icons/svg/terror.svg",
+  "system": {
+    "category": "mental",
+    "active": true,
+    "lethal": false,
+    "deathSaveModifier": 0,
+    "timeLimit": "",
+    "healingTime": "D6",
+    "permanent": false,
+    "instantDeath": false,
+    "stabilized": false,
+    "deathSaveSkill": "",
+    "rollRange": "11–16",
+    "blocksActions": false,
+    "description": "Modifier −1 on all Agility-based rolls; healing time D6 days.",
+    "price": 0,
+    "effects": [
+      {
+        "id": "automaticRollModifier-agility",
+        "active": true,
+        "type": "automaticRollModifier",
+        "application": "passive",
+        "target": "agility",
+        "attribute": "",
+        "label": "",
+        "description": "",
+        "targetMode": "",
+        "scaling": "",
+        "category": "physical",
+        "resource": "",
+        "mode": "",
+        "duration": "",
+        "handler": "",
+        "filter": "",
+        "status": "",
+        "affectedAttributes": "",
+        "affectedSkills": "",
+        "armorApplies": false,
+        "multiplier": 0,
+        "value": -1
+      }
+    ],
+    "recovery": {
+      "initialized": false,
+      "totalDays": 0,
+      "remainingDays": 0,
+      "lastProcessedAt": 0,
+      "careCredits": 0,
+      "lastCareDay": -1,
+      "deathSaveDue": false,
+      "nextDeathSaveAt": 0,
+      "nextDeathSaveRound": 0,
+      "treatmentLocked": false
+    },
+    "location": ""
+  },
+  "flags": {
+    "fvtt-yze-srd": {
+      "criticalInjuryKey": "mental-11-16-trembling",
+      "srdKey": "item:criticalInjury:trembling"
+    }
+  },
+  "folder": "UsvsCyRyoo9EILz6",
+  "ownership": {
+    "default": 2
+  },
+  "_id": "HC8Dbt7kbY48umqi",
+  "effects": [],
+  "sort": 0,
+  "_key": "!items!HC8Dbt7kbY48umqi"
+}

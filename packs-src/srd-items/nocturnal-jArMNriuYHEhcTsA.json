@@ -1,0 +1,74 @@
+{
+  "name": "Nocturnal",
+  "type": "criticalInjury",
+  "img": "icons/svg/terror.svg",
+  "system": {
+    "category": "mental",
+    "active": true,
+    "lethal": false,
+    "deathSaveModifier": 0,
+    "timeLimit": "",
+    "healingTime": "2D6",
+    "permanent": false,
+    "instantDeath": false,
+    "stabilized": false,
+    "deathSaveSkill": "",
+    "rollRange": "36–41",
+    "blocksActions": false,
+    "description": "You can sleep only during the light part of the day; healing time 2D6 days.",
+    "price": 0,
+    "effects": [
+      {
+        "id": "injurySleep-daylight",
+        "active": true,
+        "type": "injurySleep",
+        "application": "passive",
+        "target": "",
+        "attribute": "",
+        "label": "",
+        "description": "",
+        "targetMode": "",
+        "scaling": "",
+        "category": "physical",
+        "resource": "",
+        "mode": "daylight",
+        "duration": "",
+        "handler": "",
+        "filter": "",
+        "status": "",
+        "affectedAttributes": "",
+        "affectedSkills": "",
+        "armorApplies": false,
+        "multiplier": 0,
+        "value": 1
+      }
+    ],
+    "recovery": {
+      "initialized": false,
+      "totalDays": 0,
+      "remainingDays": 0,
+      "lastProcessedAt": 0,
+      "careCredits": 0,
+      "lastCareDay": -1,
+      "deathSaveDue": false,
+      "nextDeathSaveAt": 0,
+      "nextDeathSaveRound": 0,
+      "treatmentLocked": false
+    },
+    "location": ""
+  },
+  "flags": {
+    "fvtt-yze-srd": {
+      "criticalInjuryKey": "mental-36-41-nocturnal",
+      "srdKey": "item:criticalInjury:nocturnal"
+    }
+  },
+  "folder": "UsvsCyRyoo9EILz6",
+  "ownership": {
+    "default": 2
+  },
+  "_id": "jArMNriuYHEhcTsA",
+  "effects": [],
+  "sort": 0,
+  "_key": "!items!jArMNriuYHEhcTsA"
+}

@@ -1,0 +1,74 @@
+{
+  "name": "Severed Ear",
+  "type": "criticalInjury",
+  "img": "icons/svg/blood.svg",
+  "system": {
+    "category": "physical",
+    "active": true,
+    "lethal": false,
+    "deathSaveModifier": 0,
+    "timeLimit": "",
+    "healingTime": "D6",
+    "permanent": false,
+    "instantDeath": false,
+    "stabilized": false,
+    "deathSaveSkill": "",
+    "rollRange": "21",
+    "blocksActions": false,
+    "description": "Non-lethal. Observation −2; healing time D6 days.",
+    "price": 0,
+    "effects": [
+      {
+        "id": "automaticRollModifier-skill:observation",
+        "active": true,
+        "type": "automaticRollModifier",
+        "application": "passive",
+        "target": "skill:observation",
+        "attribute": "",
+        "label": "",
+        "description": "",
+        "targetMode": "",
+        "scaling": "",
+        "category": "physical",
+        "resource": "",
+        "mode": "",
+        "duration": "",
+        "handler": "",
+        "filter": "",
+        "status": "",
+        "affectedAttributes": "",
+        "affectedSkills": "",
+        "armorApplies": false,
+        "multiplier": 0,
+        "value": -2
+      }
+    ],
+    "recovery": {
+      "initialized": false,
+      "totalDays": 0,
+      "remainingDays": 0,
+      "lastProcessedAt": 0,
+      "careCredits": 0,
+      "lastCareDay": -1,
+      "deathSaveDue": false,
+      "nextDeathSaveAt": 0,
+      "nextDeathSaveRound": 0,
+      "treatmentLocked": false
+    },
+    "location": "head"
+  },
+  "flags": {
+    "fvtt-yze-srd": {
+      "criticalInjuryKey": "physical-21-21-severed-ear",
+      "srdKey": "item:criticalInjury:severed-ear"
+    }
+  },
+  "folder": "5leINEuWBtfQWIwD",
+  "ownership": {
+    "default": 2
+  },
+  "_id": "rARypjFY39TH5mAk",
+  "effects": [],
+  "sort": 0,
+  "_key": "!items!rARypjFY39TH5mAk"
+}

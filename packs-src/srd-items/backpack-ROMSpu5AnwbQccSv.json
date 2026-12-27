@@ -1,0 +1,82 @@
+{
+  "name": "Backpack",
+  "type": "gear",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "quantity": 1,
+    "weight": 0,
+    "equipped": false,
+    "bonus": 0,
+    "description": "Carries additional regular items equal to the wearer's carry limit, but gives −2 to Mobility while carried.",
+    "maxBonus": 0,
+    "price": 0,
+    "effects": [
+      {
+        "id": "srd-backpack-capacity",
+        "active": true,
+        "attribute": "",
+        "type": "carryCapacityMultiplier",
+        "target": "",
+        "value": 2,
+        "application": "passive",
+        "label": "",
+        "description": "",
+        "targetMode": "",
+        "scaling": "",
+        "category": "",
+        "resource": "",
+        "mode": "",
+        "duration": "",
+        "handler": "",
+        "filter": "",
+        "status": "",
+        "affectedAttributes": "",
+        "affectedSkills": "",
+        "armorApplies": false,
+        "multiplier": 0
+      },
+      {
+        "id": "srd-backpack-mobility",
+        "active": true,
+        "attribute": "",
+        "type": "automaticRollModifier",
+        "target": "skill:mobility",
+        "value": -2,
+        "application": "passive",
+        "label": "",
+        "description": "",
+        "targetMode": "",
+        "scaling": "",
+        "category": "",
+        "resource": "",
+        "mode": "",
+        "duration": "",
+        "handler": "",
+        "filter": "",
+        "status": "",
+        "affectedAttributes": "",
+        "affectedSkills": "",
+        "armorApplies": false,
+        "multiplier": 0
+      }
+    ],
+    "reliability": {
+      "value": 5,
+      "max": 5
+    },
+    "artifactDie": 0
+  },
+  "folder": "n26lBBnvGhaGLNyU",
+  "ownership": {
+    "default": 2
+  },
+  "flags": {
+    "fvtt-yze-srd": {
+      "srdKey": "item:gear:backpack"
+    }
+  },
+  "_id": "ROMSpu5AnwbQccSv",
+  "effects": [],
+  "sort": 0,
+  "_key": "!items!ROMSpu5AnwbQccSv"
+}

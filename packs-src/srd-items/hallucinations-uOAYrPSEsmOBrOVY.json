@@ -1,0 +1,74 @@
+{
+  "name": "Hallucinations",
+  "type": "criticalInjury",
+  "img": "icons/svg/terror.svg",
+  "system": {
+    "category": "mental",
+    "active": true,
+    "lethal": false,
+    "deathSaveModifier": 0,
+    "timeLimit": "",
+    "healingTime": "3D6",
+    "permanent": false,
+    "instantDeath": false,
+    "stabilized": false,
+    "deathSaveSkill": "",
+    "rollRange": "56",
+    "blocksActions": false,
+    "description": "Roll Insight every shift; on failure the GM introduces a powerful hallucination. Healing time 3D6 days.",
+    "price": 0,
+    "effects": [
+      {
+        "id": "injuryTrigger-hallucinations",
+        "active": true,
+        "type": "injuryTrigger",
+        "application": "passive",
+        "target": "",
+        "attribute": "",
+        "label": "",
+        "description": "",
+        "targetMode": "",
+        "scaling": "",
+        "category": "physical",
+        "resource": "",
+        "mode": "hallucinations",
+        "duration": "",
+        "handler": "",
+        "filter": "",
+        "status": "",
+        "affectedAttributes": "",
+        "affectedSkills": "",
+        "armorApplies": false,
+        "multiplier": 0,
+        "value": 1
+      }
+    ],
+    "recovery": {
+      "initialized": false,
+      "totalDays": 0,
+      "remainingDays": 0,
+      "lastProcessedAt": 0,
+      "careCredits": 0,
+      "lastCareDay": -1,
+      "deathSaveDue": false,
+      "nextDeathSaveAt": 0,
+      "nextDeathSaveRound": 0,
+      "treatmentLocked": false
+    },
+    "location": ""
+  },
+  "flags": {
+    "fvtt-yze-srd": {
+      "criticalInjuryKey": "mental-56-56-hallucinations",
+      "srdKey": "item:criticalInjury:hallucinations"
+    }
+  },
+  "folder": "UsvsCyRyoo9EILz6",
+  "ownership": {
+    "default": 2
+  },
+  "_id": "uOAYrPSEsmOBrOVY",
+  "effects": [],
+  "sort": 0,
+  "_key": "!items!uOAYrPSEsmOBrOVY"
+}

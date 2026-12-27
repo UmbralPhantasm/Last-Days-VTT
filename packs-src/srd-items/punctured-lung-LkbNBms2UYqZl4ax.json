@@ -1,0 +1,98 @@
+{
+  "name": "Punctured Lung",
+  "type": "criticalInjury",
+  "img": "icons/svg/blood.svg",
+  "system": {
+    "category": "physical",
+    "active": true,
+    "lethal": true,
+    "deathSaveModifier": 0,
+    "timeLimit": "Shift",
+    "healingTime": "D6",
+    "permanent": false,
+    "instantDeath": false,
+    "stabilized": false,
+    "deathSaveSkill": "Stamina",
+    "rollRange": "44",
+    "blocksActions": false,
+    "description": "Lethal, time limit one shift. Stamina and Mobility −2; healing time D6 days.",
+    "price": 0,
+    "effects": [
+      {
+        "id": "automaticRollModifier-skill:stamina",
+        "active": true,
+        "type": "automaticRollModifier",
+        "application": "passive",
+        "target": "skill:stamina",
+        "attribute": "",
+        "label": "",
+        "description": "",
+        "targetMode": "",
+        "scaling": "",
+        "category": "physical",
+        "resource": "",
+        "mode": "",
+        "duration": "",
+        "handler": "",
+        "filter": "",
+        "status": "",
+        "affectedAttributes": "",
+        "affectedSkills": "",
+        "armorApplies": false,
+        "multiplier": 0,
+        "value": -2
+      },
+      {
+        "id": "automaticRollModifier-skill:mobility",
+        "active": true,
+        "type": "automaticRollModifier",
+        "application": "passive",
+        "target": "skill:mobility",
+        "attribute": "",
+        "label": "",
+        "description": "",
+        "targetMode": "",
+        "scaling": "",
+        "category": "physical",
+        "resource": "",
+        "mode": "",
+        "duration": "",
+        "handler": "",
+        "filter": "",
+        "status": "",
+        "affectedAttributes": "",
+        "affectedSkills": "",
+        "armorApplies": false,
+        "multiplier": 0,
+        "value": -2
+      }
+    ],
+    "recovery": {
+      "initialized": false,
+      "totalDays": 0,
+      "remainingDays": 0,
+      "lastProcessedAt": 0,
+      "careCredits": 0,
+      "lastCareDay": -1,
+      "deathSaveDue": false,
+      "nextDeathSaveAt": 0,
+      "nextDeathSaveRound": 0,
+      "treatmentLocked": false
+    },
+    "location": "torso"
+  },
+  "flags": {
+    "fvtt-yze-srd": {
+      "criticalInjuryKey": "physical-44-44-punctured-lung",
+      "srdKey": "item:criticalInjury:punctured-lung"
+    }
+  },
+  "folder": "5leINEuWBtfQWIwD",
+  "ownership": {
+    "default": 2
+  },
+  "_id": "LkbNBms2UYqZl4ax",
+  "effects": [],
+  "sort": 0,
+  "_key": "!items!LkbNBms2UYqZl4ax"
+}
