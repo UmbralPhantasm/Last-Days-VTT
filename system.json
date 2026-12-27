@@ -9,6 +9,8 @@
     }
   ],
   "version": "14.0.85",
+  "manifest": "https://raw.githubusercontent.com/UmbralPhantasm/Last-Days-VTT/main/system.json",
+  "download": "https://github.com/UmbralPhantasm/Last-Days-VTT/archive/refs/heads/main.zip",
   "url": "https://github.com/mrbakerslop/fvtt-yze-srd-toolkit",
   "compatibility": {
     "minimum": "14",
